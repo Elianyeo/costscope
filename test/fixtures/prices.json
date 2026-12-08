@@ -1,0 +1,4 @@
+{
+  "claude-opus-5": { "input": 5, "cacheWrite": 6.25, "cacheRead": 0.5, "output": 25 },
+  "gpt-6": { "input": 2.5, "cacheWrite": 3, "cacheRead": 0.25, "output": 15 }
+}

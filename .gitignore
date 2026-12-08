@@ -1,0 +1,7 @@
+node_modules/
+desktop/dist/
+release/
+app/build/
+.workbuddy/
+*.log
+.DS_Store

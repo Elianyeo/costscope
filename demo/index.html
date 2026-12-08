@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>costscope · terminal UI</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #0b0f14;
+    --border: #30363d;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --dim: #6e7681;
+    --green: #3fb950;
+    --blue: #58a6ff;
+    --yellow: #d29922;
+    --purple: #bc8cff;
+    --red: #f85149;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+  }
+  .terminal {
+    width: 100%;
+    max-width: 960px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 24px 80px rgba(0,0,0,.5);
+  }
+  .titlebar {
+    height: 44px;
+    background: #161b22;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    gap: 8px;
+    position: relative;
+  }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .dot.r { background: #ff5f57; } .dot.y { background: #febc2e; } .dot.g { background: #28c840; }
+  .title { position: absolute; left: 0; right: 0; text-align: center; font-size: 13px; color: var(--muted); pointer-events: none; }
+  .body { padding: 28px 32px 32px; font-size: 15px; line-height: 1.9; }
+  .cmd { color: var(--blue); }
+  .cmd .flag { color: var(--muted); }
+  .cursor { display: inline-block; width: 9px; height: 18px; background: var(--green); vertical-align: -3px; animation: blink 1s step-end infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .muted { color: var(--muted); }
+  .dim { color: var(--dim); }
+  .green { color: var(--green); }
+  .yellow { color: var(--yellow); }
+  .blue { color: var(--blue); }
+  .purple { color: var(--purple); }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 18px 0; }
+  .total-label { color: var(--muted); font-size: 14px; letter-spacing: 1px; }
+  .total { font-size: 52px; font-weight: 700; line-height: 1.2; margin: 4px 0 20px; background: linear-gradient(90deg, var(--green), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .metric { display: grid; grid-template-columns: 120px 110px 1fr; align-items: center; gap: 12px; margin: 6px 0; }
+  .bar { height: 14px; background: #21262d; border-radius: 3px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; border-radius: 3px; }
+  .section-title { color: var(--fg); font-weight: 700; margin: 22px 0 8px; }
+  .table-row { display: grid; grid-template-columns: 1fr 80px 120px 110px; gap: 12px; color: var(--muted); }
+  .table-row.head { color: var(--dim); font-size: 13px; }
+  .table-row .v { color: var(--fg); text-align: right; }
+  .table-row .c { color: var(--yellow); text-align: right; }
+  .tabs { display: flex; gap: 8px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border); }
+  .tab { background: #161b22; border: 1px solid var(--border); color: var(--muted); padding: 7px 14px; border-radius: 6px; font: inherit; font-size: 13px; cursor: pointer; }
+  .tab:hover { border-color: var(--blue); color: var(--fg); }
+  .tab.active { border-color: var(--green); color: var(--green); }
+  .foot { margin-top: 18px; color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="terminal">
+  <div class="titlebar">
+    <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+    <span class="title">costscope — local cost microscope</span>
+  </div>
+  <div class="body">
+    <div><span class="cmd">$</span> costscope<span class="flag"> --share</span><span class="cursor"></span></div>
+    <div class="muted">scanned <span class="fg">260 sessions · 28.5K billable requests</span></div>
+    <hr>
+
+    <div class="total-label">TOTAL SPEND</div>
+    <div class="total" id="total">$4,492.67</div>
+
+    <div class="metric"><span class="muted">input</span><span>1.3M tok</span><div class="bar"><i style="width:2%;background:var(--blue)"></i></div></div>
+    <div class="metric"><span class="muted">cache write</span><span>178M tok</span><div class="bar"><i style="width:4%;background:var(--yellow)"></i></div></div>
+    <div class="metric"><span class="muted">cache read</span><span>7.3B tok</span><div class="bar"><i style="width:98%;background:var(--green)"></i></div></div>
+    <div class="metric"><span class="muted">output</span><span>31M tok</span><div class="bar"><i style="width:5%;background:var(--purple)"></i></div></div>
+    <div class="metric"><span class="muted">cache hit</span><span class="green">97.6%</span><span class="dim">higher = cheaper</span></div>
+
+    <div class="section-title">BY MODEL</div>
+    <div class="table-row head"><span>model</span><span style="text-align:right">req</span><span style="text-align:right">tokens</span><span style="text-align:right">cost</span></div>
+    <div class="table-row"><span>claude-opus-5-5</span><span class="v">11099</span><span class="v">3.7B</span><span class="c">$2,470.15</span></div>
+    <div class="table-row"><span>claude-opus-5</span><span class="v">7086</span><span class="v">1.7B</span><span class="c">$1,283.29</span></div>
+    <div class="table-row"><span>claude-opus-4-8</span><span class="v">1522</span><span class="v">327M</span><span class="c">$737.97</span></div>
+
+    <div class="tabs">
+      <button class="tab active" data-adapter="claude">Claude Code</button>
+      <button class="tab" data-adapter="codex">Codex</button>
+      <button class="tab" data-adapter="share">Share card</button>
+    </div>
+    <div class="foot">all data stayed on this machine. no network, no upload.</div>
+  </div>
+</div>
+
+<script>
+  const data = {
+    claude: { total: '$4,492.67', scanned: '260 sessions · 28.5K billable requests' },
+    codex: { total: '$758.72', scanned: '38 sessions · 11.9K billable requests' },
+    share: { total: '$4,511.94', scanned: 'share card · aggregated only' },
+  };
+  document.querySelectorAll('.tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.tab').forEach((t) => t.classList.remove('active'));
+      tab.classList.add('active');
+      const d = data[tab.dataset.adapter];
+      document.getElementById('total').textContent = d.total;
+      document.querySelectorAll('.muted')[0].innerHTML = 'scanned <span class="fg">' + d.scanned + '</span>';
+    });
+  });
+</script>
+</body>
+</html>

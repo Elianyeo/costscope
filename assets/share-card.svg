@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="costscope share card">
+  <title>costscope — my AI coding bill</title>
+  <desc>Privacy-safe aggregate AI coding cost summary generated locally by costscope.</desc>
+  <defs>
+    <linearGradient id="csbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="csaccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3fb950"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#csbg)"/>
+  <g transform="translate(60,60)">
+    <rect width="1080" height="510" rx="12" fill="#0b0f14" stroke="#30363d" stroke-width="1.5"/>
+    <rect width="1080" height="44" rx="12" fill="#161b22"/>
+    <rect y="32" width="1080" height="12" fill="#161b22"/>
+    <circle cx="26" cy="22" r="7" fill="#ff5f57"/>
+    <circle cx="50" cy="22" r="7" fill="#febc2e"/>
+    <circle cx="74" cy="22" r="7" fill="#28c840"/>
+    <text x="540" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" fill="#8b949e">costscope — privacy-safe share card</text>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20">
+      <text x="40" y="92" fill="#58a6ff">$</text>
+      <text x="66" y="92" fill="#e6edf3">costscope</text>
+      <text x="196" y="92" fill="#8b949e">--share</text>
+      <text x="300" y="92" fill="#3fb950">&#9608;</text>
+      <text x="40" y="140" fill="#8b949e">scanned</text>
+      <text x="150" y="140" fill="#e6edf3">260 sessions · 28.5K requests · 52 days</text>
+      <rect x="40" y="170" width="1000" height="1" fill="#30363d"/>
+      <text x="40" y="220" fill="#8b949e">TOTAL SPEND</text>
+      <text x="240" y="228" font-size="46" font-weight="700" fill="url(#csaccent)">$4,511.94</text>
+      <text x="40" y="280" fill="#8b949e">input</text>
+      <text x="190" y="280" fill="#e6edf3">1.3M tok</text>
+      <rect x="330" y="264" width="320" height="16" rx="3" fill="#21262d"/>
+      <rect x="330" y="264" width="4" height="16" rx="3" fill="#58a6ff"/>
+      <text x="40" y="320" fill="#8b949e">cache write</text>
+      <text x="190" y="320" fill="#e6edf3">178.2M tok</text>
+      <rect x="330" y="304" width="320" height="16" rx="3" fill="#21262d"/>
+      <rect x="330" y="304" width="8" height="16" rx="3" fill="#d29922"/>
+      <text x="40" y="360" fill="#8b949e">cache read</text>
+      <text x="190" y="360" fill="#e6edf3">7.30B tok</text>
+      <rect x="330" y="344" width="320" height="16" rx="3" fill="#21262d"/>
+      <rect x="330" y="344" width="320" height="16" rx="3" fill="#3fb950"/>
+      <text x="40" y="400" fill="#8b949e">output</text>
+      <text x="190" y="400" fill="#e6edf3">31.3M tok</text>
+      <rect x="330" y="384" width="320" height="16" rx="3" fill="#21262d"/>
+      <rect x="330" y="384" width="4" height="16" rx="3" fill="#bc8cff"/>
+      <rect x="40" y="434" width="1000" height="1" fill="#30363d"/>
+      <text x="40" y="472" fill="#8b949e">cache hit</text>
+      <text x="160" y="472" font-weight="700" fill="#3fb950">97.6%</text>
+      <text x="300" y="472" fill="#8b949e">top model</text>
+      <text x="440" y="472" fill="#e6edf3">claude-opus-5-5</text>
+      <text x="40" y="502" fill="#6e7681" font-size="15">aggregate numbers only · no paths, projects or session ids</text>
+    </g>
+  </g>
+  <g transform="translate(60,592)">
+    <text font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#6e7681">costscope · local-only · Claude Code</text>
+    <text x="1020" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#6e7681">npx costscope</text>
+  </g>
+</svg>

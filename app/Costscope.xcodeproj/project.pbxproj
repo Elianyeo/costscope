@@ -1,0 +1,322 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000000000000000000001 /* CostscopeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001 /* CostscopeApp.swift */; };
+		A1000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000002 /* ContentView.swift */; };
+		A1000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000003 /* Models.swift */; };
+		A1000000000000000000004 /* Pricing.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000004 /* Pricing.swift */; };
+		A1000000000000000000005 /* LogScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000005 /* LogScanner.swift */; };
+		A1000000000000000000006 /* Analyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000006 /* Analyzer.swift */; };
+		A1000000000000000000007 /* SWKPICard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000007 /* SWKPICard.swift */; };
+		A1000000000000000000008 /* SWBarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000008 /* SWBarChart.swift */; };
+		A1000000000000000000009 /* SWTypewriterText.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000009 /* SWTypewriterText.swift */; };
+		A100000000000000000000A /* TerminalTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000A /* TerminalTheme.swift */; };
+		A100000000000000000000B /* ShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000B /* ShareCardView.swift */; };
+		A100000000000000000000C /* TokenHeatmapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000C /* TokenHeatmapView.swift */; };
+		A100000000000000000000D /* SWActivityHeatmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000000000000000000D /* SWActivityHeatmap.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A2000000000000000000001 /* CostscopeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CostscopeApp.swift; sourceTree = "<group>"; };
+		A2000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A2000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A2000000000000000000004 /* Pricing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pricing.swift; sourceTree = "<group>"; };
+		A2000000000000000000005 /* LogScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogScanner.swift; sourceTree = "<group>"; };
+		A2000000000000000000006 /* Analyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Analyzer.swift; sourceTree = "<group>"; };
+		A2000000000000000000007 /* SWKPICard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SWKPICard.swift; sourceTree = "<group>"; };
+		A2000000000000000000008 /* SWBarChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SWBarChart.swift; sourceTree = "<group>"; };
+		A2000000000000000000009 /* SWTypewriterText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SWTypewriterText.swift; sourceTree = "<group>"; };
+		A200000000000000000000A /* TerminalTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalTheme.swift; sourceTree = "<group>"; };
+		A200000000000000000000B /* ShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardView.swift; sourceTree = "<group>"; };
+		A200000000000000000000C /* TokenHeatmapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenHeatmapView.swift; sourceTree = "<group>"; };
+		A200000000000000000000D /* SWActivityHeatmap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SWActivityHeatmap.swift; sourceTree = "<group>"; };
+		A20000000000000000000F1 /* Costscope.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Costscope.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A3000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A4000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A4000000000000000000002 /* Costscope */,
+				A4000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A4000000000000000000002 /* Costscope */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001 /* CostscopeApp.swift */,
+				A2000000000000000000002 /* ContentView.swift */,
+				A4000000000000000000003 /* Data */,
+				A4000000000000000000004 /* Components */,
+			);
+			path = Costscope;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000003 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000003 /* Models.swift */,
+				A2000000000000000000004 /* Pricing.swift */,
+				A2000000000000000000005 /* LogScanner.swift */,
+				A2000000000000000000006 /* Analyzer.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000004 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000007 /* SWKPICard.swift */,
+				A2000000000000000000008 /* SWBarChart.swift */,
+				A2000000000000000000009 /* SWTypewriterText.swift */,
+				A200000000000000000000A /* TerminalTheme.swift */,
+				A200000000000000000000B /* ShareCardView.swift */,
+				A200000000000000000000C /* TokenHeatmapView.swift */,
+				A200000000000000000000D /* SWActivityHeatmap.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A4000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000F1 /* Costscope.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A5000000000000000000001 /* Costscope */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7000000000000000000002 /* Build configuration list for PBXNativeTarget "Costscope" */;
+			buildPhases = (
+				A6000000000000000000001 /* Sources */,
+				A3000000000000000000001 /* Frameworks */,
+				A6000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Costscope;
+			productName = Costscope;
+			productReference = A20000000000000000000F1 /* Costscope.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A5000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A5000000000000000000001 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = A7000000000000000000001 /* Build configuration list for PBXProject "Costscope" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A4000000000000000000001;
+			productRefGroup = A4000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A5000000000000000000001 /* Costscope */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A6000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A6000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000001 /* CostscopeApp.swift in Sources */,
+				A1000000000000000000002 /* ContentView.swift in Sources */,
+				A1000000000000000000003 /* Models.swift in Sources */,
+				A1000000000000000000004 /* Pricing.swift in Sources */,
+				A1000000000000000000005 /* LogScanner.swift in Sources */,
+				A1000000000000000000006 /* Analyzer.swift in Sources */,
+				A1000000000000000000007 /* SWKPICard.swift in Sources */,
+				A1000000000000000000008 /* SWBarChart.swift in Sources */,
+				A1000000000000000000009 /* SWTypewriterText.swift in Sources */,
+				A100000000000000000000A /* TerminalTheme.swift in Sources */,
+				A100000000000000000000B /* ShareCardView.swift in Sources */,
+				A100000000000000000000C /* TokenHeatmapView.swift in Sources */,
+				A100000000000000000000D /* SWActivityHeatmap.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A7000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A7000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A7000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Costscope/Costscope.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.costscope.local;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited) -disable-sandbox";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A7000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Costscope/Costscope.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.costscope.local;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited) -disable-sandbox";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A7000000000000000000001 /* Build configuration list for PBXProject "Costscope" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000000000000000000003 /* Debug */,
+				A7000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7000000000000000000002 /* Build configuration list for PBXNativeTarget "Costscope" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000000000000000000005 /* Debug */,
+				A7000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A5000000000000000000002 /* Project object */;
+}

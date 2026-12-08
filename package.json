@@ -1,0 +1,65 @@
+{
+  "name": "costscope",
+  "version": "0.1.0",
+  "description": "See exactly what your AI coding agents cost. Local-only CLI and desktop app.",
+  "author": "Elian",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "main": "desktop/dist/main/main.cjs",
+  "bin": { "costscope": "./bin/costscope.js" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node bin/costscope.js",
+    "typecheck:desktop": "tsc -p desktop/tsconfig.json --noEmit",
+    "build:desktop-main": "vite build --config desktop/vite.main.config.ts",
+    "build:desktop-renderer": "vite build --config desktop/vite.config.ts",
+    "build:desktop": "npm run build:desktop-main && npm run build:desktop-renderer",
+    "dev:desktop": "npm run build:desktop-main && concurrently -k -n renderer,electron -c cyan,green \"npm:dev:renderer\" \"npm:dev:electron\"",
+    "dev:renderer": "vite --config desktop/vite.config.ts",
+    "dev:electron": "electron desktop/dist/main/main.cjs",
+    "dist:desktop": "npm run build:desktop && electron-builder",
+    "dist:mac": "npm run build:desktop && electron-builder --mac dmg zip",
+    "dist:win": "npm run build:desktop && electron-builder --win nsis",
+    "verify:mac": "bash scripts/verify-mac-signing.sh",
+    "hash:mac": "bash scripts/print-hashes.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "concurrently": "^10.0.0",
+    "electron": "^45.0.0",
+    "electron-builder": "^26.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0"
+  },
+  "build": {
+    "appId": "com.costscope.desktop",
+    "productName": "Costscope",
+    "directories": {
+      "output": "release",
+      "buildResources": "assets"
+    },
+    "files": [
+      "package.json",
+      "desktop/dist/**/*",
+      "src/**/*",
+      "assets/**/*"
+    ],
+    "mac": {
+      "target": ["dmg", "zip"],
+      "category": "public.app-category.developer-tools",
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist"
+    },
+    "win": {
+      "target": ["nsis"]
+    }
+  },
+  "license": "MIT"
+}
