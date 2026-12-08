@@ -6,12 +6,12 @@
 
 | 项 | 值 |
 |---|---|
-| 文件名 | `Costscope-0.1.0-mac-arm64-unsigned.zip` |
+| 文件名 | `Costscope-0.1.0-arm64.dmg` |
 | 版本 | 0.1.0 |
 | 架构 | Apple Silicon（arm64） |
 | 系统要求 | macOS 13 Ventura 或更高 |
-| 大小 | 121,302,341 字节（约 116 MiB） |
-| SHA-256 | `a044654718092271433c6d486e8ddbab1933f690e7997e506581033bb707e8f0` |
+| 大小 | 122,152,634 字节（约 116.5 MiB） |
+| SHA-256 | `827a328ea97489a29de8b630296f011935cd4e383f76c91e54ba282e12e4606b` |
 
 Intel Mac 版本次未提供。
 
@@ -19,10 +19,10 @@ Intel Mac 版本次未提供。
 
 ## 二、安装
 
-1. 下载 zip，双击解压得到 `Costscope.app`。
-2. 把 `Costscope.app` 拖进「应用程序」文件夹。
-   > 直接在解压目录里运行也可以，但放到「应用程序」更稳定，后续替换版本也方便。
-3. **不要双击打开。** 先按住 `Control` 点击 App 图标，选择「打开」，在弹窗里再点一次「打开」。
+1. 下载 dmg，双击打开，会挂载出一个名为「Costscope」的磁盘映像窗口。
+2. 把窗口里的 `Costscope` 拖到旁边的「应用程序」文件夹，然后在 Finder 侧边栏点「推出」卸载映像。
+   > 直接在映像里运行也可以，但拖进「应用程序」更稳定，后续替换版本也方便。
+3. **第一次不要直接双击。** 先按住 `Control` 点击 App 图标，选择「打开」，在弹窗里再点一次「打开」。
 4. 首次启动后，后续可直接双击。
 
 ## 三、被系统拦住了怎么办
@@ -52,7 +52,7 @@ xattr -dr com.apple.quarantine /Applications/Costscope.app
 在终端执行：
 
 ```bash
-shasum -a 256 ~/Downloads/Costscope-0.1.0-mac-arm64-unsigned.zip
+shasum -a 256 ~/Downloads/Costscope-0.1.0-arm64.dmg
 ```
 
 输出应与本文档第一部分的 SHA-256 完全一致。不一致说明下载中断或被篡改，请重新下载，不要继续安装。
@@ -96,7 +96,7 @@ rm -f  ~/.costscope/prices.json                   # 自定义价格表（若使�
 
 ## English quick start
 
-1. Unzip and move `Costscope.app` to `/Applications`.
+1. Open the `.dmg`, drag `Costscope` into the `Applications` folder shown next to it, then eject the disk image.
 2. **Do not double-click first.** Right-click the app → **Open** → **Open** again in the dialog.
 3. If macOS says the app is damaged, run:
    ```bash
@@ -104,8 +104,8 @@ rm -f  ~/.costscope/prices.json                   # 自定义价格表（若使�
    ```
 4. Verify the download:
    ```bash
-   shasum -a 256 ~/Downloads/Costscope-0.1.0-mac-arm64-unsigned.zip
+   shasum -a 256 ~/Downloads/Costscope-0.1.0-arm64.dmg
    ```
-   Expected: `a044654718092271433c6d486e8ddbab1933f690e7997e506581033bb707e8f0`
+   Expected: `827a328ea97489a29de8b630296f011935cd4e383f76c91e54ba282e12e4606b`
 
 Requires macOS 13+ on Apple Silicon. Scanning is fully local; nothing is uploaded. Costs are estimates based on local logs and fixed offline FX rates.

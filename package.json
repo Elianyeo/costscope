@@ -18,7 +18,7 @@
     "dev:renderer": "vite --config desktop/vite.config.ts",
     "dev:electron": "electron desktop/dist/main/main.cjs",
     "dist:desktop": "npm run build:desktop && electron-builder",
-    "dist:mac": "npm run build:desktop && electron-builder --mac dmg zip",
+    "dist:mac": "npm run build:desktop && electron-builder --mac dmg",
     "verify:mac": "bash scripts/verify-mac-signing.sh",
     "hash:mac": "bash scripts/print-hashes.sh"
   },
@@ -49,7 +49,7 @@
       "assets/**/*"
     ],
     "mac": {
-      "target": ["dmg", "zip"],
+      "target": ["dmg"],
       "category": "public.app-category.developer-tools",
       "hardenedRuntime": true,
       "gatekeeperAssess": false,
