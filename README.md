@@ -11,9 +11,9 @@
 
 ## 当前状态
 
-v0.1.0 内测版。macOS 包为 **Apple Silicon、未签名、未公证**，首次打开需手动放行；安装、校验与卸载步骤见 [DISTRIBUTION.md](DISTRIBUTION.md)。Windows 安装包尚未实机验收。
+v0.1.0 内测版。**[下载 macOS 安装包](https://github.com/Elianyeo/costscope/releases/latest)** — Apple Silicon、macOS 13+、115.7 MB。包**未签名、未公证**，首次打开需手动放行；安装、校验与卸载步骤见 [DISTRIBUTION.md](DISTRIBUTION.md)。
 
-包不在 npm 上，请从仓库直接运行或使用 Release 附件。
+本次只发布 macOS 包。Windows 安装包暂不提供，需要时可在 Windows 上执行 `npm run dist:win` 自行构建。包不在 npm 上，也可以直接从仓库运行 CLI。
 
 ## 快速开始
 
@@ -175,7 +175,7 @@ npm run dev:desktop        # 开发模式
 npm run typecheck:desktop  # TypeScript 检查
 npm run build:desktop      # 生成 main / renderer 产物
 npm run dist:mac           # macOS dmg + zip
-npm run dist:win           # Windows nsis
+npm run dist:win           # Windows nsis（未验收，首发不提供）
 npm run verify:mac         # 校验签名、Gatekeeper 与公证票据
 npm run hash:mac           # 输出版本、系统要求、大小与 SHA-256
 ```
@@ -192,7 +192,7 @@ npm run hash:mac           # 输出版本、系统要求、大小与 SHA-256
 - Claude Code 日志格式随版本变化，解析器做了容错，新字段可能需要更新
 - Codex 轮转归档 `.jsonl.zst` 需要系统安装 `zstd`；缺失或解压失败时 CLI 与桌面端会明确提示归档未纳入统计
 - 汇率是固定离线参考值，不随市场变化；费用均为估算，不等于服务商账单
-- 桌面端仅提供 Apple Silicon 构建，Intel Mac 需自行构建
+- 桌面端仅提供 Apple Silicon 的 macOS 构建；Intel Mac 与 Windows 需自行构建
 
 ## 结构
 
@@ -243,9 +243,9 @@ Scans local coding-agent logs and works out real spend, cache hit rate, the most
 
 ## Status
 
-v0.1.0 beta. The macOS build is **Apple Silicon, unsigned and not notarized**, so the first launch needs a manual allow. Install, verification and uninstall steps are in [DISTRIBUTION.md](DISTRIBUTION.md). The Windows installer has not been verified on real hardware yet.
+v0.1.0 beta. **[Download the macOS build](https://github.com/Elianyeo/costscope/releases/latest)** — Apple Silicon, macOS 13+, 115.7 MB. The build is **unsigned and not notarized**, so the first launch needs a manual allow. Install, verification and uninstall steps are in [DISTRIBUTION.md](DISTRIBUTION.md).
 
-The package is not published to npm. Run it from the repo or use the Release attachment.
+This release ships macOS only; there is no Windows installer for now — build it yourself on Windows with `npm run dist:win`. The package is not published to npm, and you can also run the CLI straight from the repo.
 
 ## Quick start
 
@@ -409,7 +409,7 @@ npm run dev:desktop        # dev mode
 npm run typecheck:desktop  # TypeScript check
 npm run build:desktop      # build main / renderer
 npm run dist:mac           # macOS dmg + zip
-npm run dist:win           # Windows nsis
+npm run dist:win           # Windows nsis (unverified, not shipped in this release)
 npm run verify:mac         # check signature, Gatekeeper and notarization ticket
 npm run hash:mac           # print version, requirements, size and SHA-256
 ```
@@ -426,7 +426,7 @@ With a manually chosen folder, `auto` walks every source and de-duplicates files
 - Claude Code log formats change between releases; the parser is tolerant, but new fields may need an update
 - Codex rotated archives (`.jsonl.zst`) require `zstd` on the system; when it is missing or extraction fails, both CLI and desktop state clearly that the archives were excluded
 - Exchange rates are fixed offline references and do not track the market; all figures are estimates, not provider invoices
-- The desktop build is Apple Silicon only; Intel Macs need a local build
+- The desktop build ships for Apple Silicon macOS only; Intel Macs and Windows need a local build
 
 ## Structure
 

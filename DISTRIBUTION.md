@@ -15,6 +15,8 @@
 
 Intel Mac 与 Windows 版本次未提供。
 
+下载地址：<https://github.com/Elianyeo/costscope/releases/latest>
+
 ## 二、安装
 
 1. 下载 zip，双击解压得到 `Costscope.app`。
