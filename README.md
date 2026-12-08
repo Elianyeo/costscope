@@ -11,9 +11,7 @@
 - **CLI**：零运行时依赖，Node.js 18+
 - **桌面端**：Electron + React + TypeScript，macOS（Apple Silicon）
 
-**欢迎取用，也欢迎一起改。** 这个工具还在内测，用得顺手就随便用；哪里不对、想支持新的日志来源或界面语言，都直接开 [Issue](https://github.com/Elianyeo/costscope/issues)；已经写好的代码，提 [PR](https://github.com/Elianyeo/costscope/pulls) 就行，不必先问。
-
-[当前状态](#当前状态) · [快速开始](#快速开始) · [为什么做这个](#为什么做这个) · [功能](#功能) · [用法](#用法) · [多语言与货币](#多语言与货币) · [支持的来源](#支持的来源) · [隐私](#隐私) · [桌面端](#桌面端macos) · [已知限制](#已知限制) · [结构](#结构) · [参与贡献](#参与贡献)
+[当前状态](#当前状态) · [快速开始](#快速开始) · [为什么做这个](#为什么做这个) · [功能](#功能) · [用法](#用法) · [多语言与货币](#多语言与货币) · [支持的来源](#支持的来源) · [隐私](#隐私) · [桌面端](#桌面端macos) · [已知限制](#已知限制) · [结构](#结构)
 
 ## 当前状态
 
@@ -241,26 +239,6 @@ CLI 零运行时依赖，Node.js 18+；桌面端开发与构建需 Node.js 20.19
 
 MIT License，见 [LICENSE](LICENSE)。变更记录见 [CHANGELOG.md](CHANGELOG.md)。
 
-## 参与贡献
-
-欢迎任何人使用、反馈和改进，不需要是作者的熟人，也不必先打招呼。
-
-- **反馈问题**：装不上、跑起来报错、金额看着不对，都可以开 [Issue](https://github.com/Elianyeo/costscope/issues)。附上 macOS 版本、芯片型号和操作步骤；日志不要直接贴原文，先用「导出 JSON」拿到脱敏报告。
-- **支持新的日志来源**：`src/adapters.js` 里加探测与读取，`src/core/parsers.js` 里加解析（只依赖文本，CLI 与桌面端共用），再往 `test/fixtures/` 放一份脱敏样例。
-- **增加界面语言**：在 `src/locale.js` 的语言包表里加词条与固定汇率，`npm test` 的 locale 用例会指出缺了哪个键。
-- **改文档**：错字、读不通的句子、缺失的示例，直接提 PR。
-
-提交前建议本地跑一遍：
-
-```bash
-npm test                   # 33 个用例：日志解析、契约、桌面端对齐、多语言
-npm run typecheck:desktop  # 类型检查
-```
-
-PR 里写清楚改了什么、为什么改，能复现的附一条命令；没做完也可以先开 Draft PR 讨论。
-
-不写代码同样算贡献：把这个工具转给一样在用 agent 的同事，或者指出某段文档容易误读，都欢迎。觉得有用的话，点个 Star 也算数。
-
 ---
 
 Scans local coding-agent logs and works out real spend, cache hit rate, the most expensive requests and the costliest projects. **Runs entirely on your machine, zero upload.**
@@ -268,9 +246,7 @@ Scans local coding-agent logs and works out real spend, cache hit rate, the most
 - **CLI**: zero runtime dependencies, Node.js 18+
 - **Desktop**: Electron + React + TypeScript, macOS (Apple Silicon)
 
-**Use it, and feel free to shape it.** This is still a beta — if something is off, or you want another log source or UI language, open an [Issue](https://github.com/Elianyeo/costscope/issues). If you already have the fix, send a [PR](https://github.com/Elianyeo/costscope/pulls); no need to ask first.
-
-[Status](#status) · [Quick start](#quick-start) · [Why](#why) · [Features](#features) · [Usage](#usage) · [Languages and currencies](#languages-and-currencies) · [Supported sources](#supported-sources) · [Privacy](#privacy) · [Desktop](#desktop-macos) · [Known limitations](#known-limitations) · [Structure](#structure) · [Contributing](#contributing)
+[Status](#status) · [Quick start](#quick-start) · [Why](#why) · [Features](#features) · [Usage](#usage) · [Languages and currencies](#languages-and-currencies) · [Supported sources](#supported-sources) · [Privacy](#privacy) · [Desktop](#desktop-macos) · [Known limitations](#known-limitations) · [Structure](#structure)
 
 ## Status
 
@@ -499,23 +475,3 @@ app/                    SwiftUI migration reference, not part of the first relea
 The CLI has zero runtime dependencies and needs Node.js 18+. Desktop development and builds need Node.js 20.19+ or 22.12+ (Vite 8 requirement). Versions are pinned by `package-lock.json`, so `npm ci` is reproducible.
 
 MIT License, see [LICENSE](LICENSE). Changes are tracked in [CHANGELOG.md](CHANGELOG.md).
-
-## Contributing
-
-Anyone is welcome — no introduction needed.
-
-- **Report a problem**: it won't install, it crashes, or the numbers look wrong. Open an [Issue](https://github.com/Elianyeo/costscope/issues) with your macOS version, chip and the steps you took. Please don't paste raw logs; use "Export JSON" to get a redacted report first.
-- **Support a new log source**: probing and reading go in `src/adapters.js`, parsing in `src/core/parsers.js` (text-only, shared by the CLI and the desktop app), plus a redacted sample under `test/fixtures/`.
-- **Add a UI language**: add the copy and a fixed FX rate to the table in `src/locale.js`; the locale test will tell you which key is missing.
-- **Fix the docs**: typos, unclear sentences, missing examples — just open a PR.
-
-Before submitting, run:
-
-```bash
-npm test                   # 33 cases: log parsing, contracts, desktop parity, locales
-npm run typecheck:desktop
-```
-
-In the PR, say what changed and why, and include a command if it's reproducible. A half-finished Draft PR for discussion is fine too.
-
-No code required either: passing the tool to a colleague who also runs agents, or pointing out a confusing paragraph, both count. A star counts too, if you find it useful.
