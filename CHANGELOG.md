@@ -7,14 +7,14 @@ First public-ready candidate for the multi-platform MVP.
 ### Included
 
 - Local-only Node.js CLI: auto-detects Claude Code, Codex, Kimi Code, WorkBuddy, Antigravity and Qwen transcripts; keeps `--json`, `--share`, `--svg`, `--since`, `--prices`, `sources` and `update-prices`.
-- Electron desktop app for macOS and Windows with React + TypeScript + Vite, restricted preload IPC, `nodeIntegration: false` and `contextIsolation: true`.
+- Electron desktop app for macOS with React + TypeScript + Vite, restricted preload IPC, `nodeIntegration: false` and `contextIsolation: true`.
 - Shared pure parsers in `src/core/parsers.js` and Node-layer scan in `src/node/scan.js`; CLI and desktop use the same discovery, parsing, pricing and aggregation.
 - Worker-thread scanning in the desktop app; large transcript sets do not block the main process.
 - Privacy-safe JSON/SVG report export with an aggregate-only whitelist: no paths, project names, session IDs or raw log lines.
 - 12 locale/currency pairs: zh-CN/CNY, zh-TW/TWD, en-US/USD, ja-JP/JPY, ko-KR/KRW, fr/de/it/es/pt/EUR, vi-VN/VND and id-ID/IDR.
 - Fixed offline FX reference rates; analysis remains canonical in USD.
 - Regression fixtures and contract tests for CLI fields, exit codes, statistics, default/manual directories, JSON `null` lines, partial price overrides and 150k-record scans.
-- macOS signing scaffolding: hardened runtime, minimal `build/entitlements.mac.plist` (JIT only) and `scripts/verify-mac-signing.sh` checking `codesign`, `spctl` and `stapler`. `dist:mac` / `dist:win` / `verify:mac` scripts added; credentials are supplied only through environment variables.
+- macOS signing scaffolding: hardened runtime, minimal `build/entitlements.mac.plist` (JIT only) and `scripts/verify-mac-signing.sh` checking `codesign`, `spctl` and `stapler`. `dist:mac` / `verify:mac` scripts added; credentials are supplied only through environment variables.
 
 ### Verified in this build
 
@@ -26,7 +26,7 @@ First public-ready candidate for the multi-platform MVP.
 
 ### Not yet verified for public release
 
-- Windows clean install, native dialogs and real log paths.
+- Native dialogs on a real install, and real log paths on a machine outside this environment.
 - macOS signing and notarization themselves: no Developer ID certificate or Apple credentials exist in this environment, so the build is unsigned (`verify:mac` reports `not ready for public distribution`). No custom app icon is bundled.
 - Real Codex `.jsonl.zst` archives on a desktop install.
 - Live FX rates: rates are fixed reference values, not market data.

@@ -13,7 +13,7 @@
 | 大小 | 121,302,341 字节（约 116 MiB） |
 | SHA-256 | `a044654718092271433c6d486e8ddbab1933f690e7997e506581033bb707e8f0` |
 
-Intel Mac 与 Windows 版本次未提供。
+Intel Mac 版本次未提供。
 
 下载地址：<https://github.com/Elianyeo/costscope/releases/latest>
 

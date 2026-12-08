@@ -19,7 +19,6 @@
     "dev:electron": "electron desktop/dist/main/main.cjs",
     "dist:desktop": "npm run build:desktop && electron-builder",
     "dist:mac": "npm run build:desktop && electron-builder --mac dmg zip",
-    "dist:win": "npm run build:desktop && electron-builder --win nsis",
     "verify:mac": "bash scripts/verify-mac-signing.sh",
     "hash:mac": "bash scripts/print-hashes.sh"
   },
@@ -56,9 +55,6 @@
       "gatekeeperAssess": false,
       "entitlements": "build/entitlements.mac.plist",
       "entitlementsInherit": "build/entitlements.mac.plist"
-    },
-    "win": {
-      "target": ["nsis"]
     }
   },
   "license": "MIT"
