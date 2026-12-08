@@ -17,7 +17,7 @@
 
 ## 当前状态
 
-v0.1.0 内测版。**[下载 macOS 安装包](https://github.com/Elianyeo/costscope/releases/latest)** — `Costscope-0.1.0-arm64.dmg`，Apple Silicon、macOS 13+、116.5 MB。包**未签名、未公证**，首次打开需手动放行；安装、校验与卸载步骤见 [DISTRIBUTION.md](DISTRIBUTION.md)。
+v0.1.0 内测版。**[下载 macOS 安装包](https://github.com/Elianyeo/costscope/releases/latest)** — `Costscope-0.1.0-arm64.dmg`，Apple Silicon、macOS 13+、116.0 MB。包**未签名、未公证**，首次打开需手动放行；安装、校验与卸载步骤见 [DISTRIBUTION.md](DISTRIBUTION.md)。
 
 本次只提供 macOS 包。包不在 npm 上，也可以直接从仓库运行 CLI。
 
@@ -274,7 +274,7 @@ Scans local coding-agent logs and works out real spend, cache hit rate, the most
 
 ## Status
 
-v0.1.0 beta. **[Download the macOS build](https://github.com/Elianyeo/costscope/releases/latest)** — `Costscope-0.1.0-arm64.dmg`, Apple Silicon, macOS 13+, 116.5 MB. The build is **unsigned and not notarized**, so the first launch needs a manual allow. Install, verification and uninstall steps are in [DISTRIBUTION.md](DISTRIBUTION.md).
+v0.1.0 beta. **[Download the macOS build](https://github.com/Elianyeo/costscope/releases/latest)** — `Costscope-0.1.0-arm64.dmg`, Apple Silicon, macOS 13+, 116.0 MB. The build is **unsigned and not notarized**, so the first launch needs a manual allow. Install, verification and uninstall steps are in [DISTRIBUTION.md](DISTRIBUTION.md).
 
 This release ships macOS only. The package is not published to npm, and you can also run the CLI straight from the repo.
 

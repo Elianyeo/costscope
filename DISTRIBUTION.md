@@ -10,8 +10,8 @@
 | 版本 | 0.1.0 |
 | 架构 | Apple Silicon（arm64） |
 | 系统要求 | macOS 13 Ventura 或更高 |
-| 大小 | 122,152,634 字节（约 116.5 MiB） |
-| SHA-256 | `827a328ea97489a29de8b630296f011935cd4e383f76c91e54ba282e12e4606b` |
+| 大小 | 121,608,279 字节（约 116.0 MiB） |
+| SHA-256 | `2bfc8d374f11fbe3e4b95eacaf0675d832814a562bfad4293a02753674c730a5` |
 
 Intel Mac 版本次未提供。
 
@@ -19,7 +19,7 @@ Intel Mac 版本次未提供。
 
 ## 二、安装
 
-1. 下载 dmg，双击打开，会挂载出一个名为「Costscope」的磁盘映像窗口。
+1. 下载 dmg，双击打开，会挂载出一个以 Costscope 命名的磁盘映像窗口。
 2. 把窗口里的 `Costscope` 拖到旁边的「应用程序」文件夹，然后在 Finder 侧边栏点「推出」卸载映像。
    > 直接在映像里运行也可以，但拖进「应用程序」更稳定，后续替换版本也方便。
 3. **第一次不要直接双击。** 先按住 `Control` 点击 App 图标，选择「打开」，在弹窗里再点一次「打开」。
@@ -106,6 +106,6 @@ rm -f  ~/.costscope/prices.json                   # 自定义价格表（若使�
    ```bash
    shasum -a 256 ~/Downloads/Costscope-0.1.0-arm64.dmg
    ```
-   Expected: `827a328ea97489a29de8b630296f011935cd4e383f76c91e54ba282e12e4606b`
+   Expected: `2bfc8d374f11fbe3e4b95eacaf0675d832814a562bfad4293a02753674c730a5`
 
 Requires macOS 13+ on Apple Silicon. Scanning is fully local; nothing is uploaded. Costs are estimates based on local logs and fixed offline FX rates.

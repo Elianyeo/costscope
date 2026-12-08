@@ -153,7 +153,7 @@ export default function App() {
               <div className="scanned">
                 {s('scanned')} {meta?.files ?? 0} {s('sessions')} · {result.requests} {s('billableRequests')}
               </div>
-              <div className="total-label">{s('totalSpend')} · {meta?.currency ?? loc.currency} · {s('estimated')}</div>
+              <div className="total-label">{s('totalSpend')} · {loc.currency} · {s('estimated')}</div>
               <div className="total">{money(result.totalCost)}</div>
 
               {tokenRows.map((row) => (

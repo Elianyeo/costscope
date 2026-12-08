@@ -16,6 +16,10 @@ First public-ready candidate for the multi-platform MVP.
 - Regression fixtures and contract tests for CLI fields, exit codes, statistics, default/manual directories, JSON `null` lines, partial price overrides and 150k-record scans.
 - macOS signing scaffolding: hardened runtime, minimal `build/entitlements.mac.plist` (JIT only) and `scripts/verify-mac-signing.sh` checking `codesign`, `spctl` and `stapler`. `dist:mac` / `verify:mac` scripts added; credentials are supplied only through environment variables.
 
+### Fixed
+
+- Desktop: the currency label above the total now follows the selected locale instead of the currency captured at scan time. Switching language without rescanning used to show `TOTAL SPEND · CNY` above a `$5,675.00` amount; label and figure now always agree.
+
 ### Verified in this build
 
 - 33 automated tests, TypeScript type check and Vite builds pass.
@@ -23,6 +27,7 @@ First public-ready candidate for the multi-platform MVP.
 - Packaged macOS app: `preload → IPC → worker` scan round trip returns the same request count and USD cost as the CLI, with `locale/currency/fxRate` carried through `meta`.
 - Worker threads load correctly from inside `app.asar`; no unpacked resources are required.
 - Report export contains no project names, local paths or session IDs.
+- Locale switch without rescanning keeps label and amount consistent (`TOTAL SPEND · USD` above `$5,675.00`), checked against the packaged app over CDP.
 
 ### Not yet verified for public release
 
